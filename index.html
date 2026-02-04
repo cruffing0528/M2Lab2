@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M2 Lab 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+    <style>
+        h1              {margin-bottom: 30px;}
+        label           {font-weight: bold;}
+        input, select   {margin-bottom: 10px;}
+        form            {width: 30%; padding: 20px;}
+    </style>
+</head>
+<body class="mt-2 ml-4">
+    <h1>Employee Management System</h1>
+    <form id="empForm">
+        <h3>Add Employee</h3>
+            <p>8-Digit Employee ID:
+                <input type="text" id="id">
+            </p><br>
+            <p>Name:
+                <input type="text" id="name">
+            </p><br>
+            <p>4-Digit Extension:
+                <input type="text" id="ext">
+            </p><br>
+            <p>Email:
+                <input type="text" id="email">
+            </p><br>
+            <p>Department:
+                <select id="department">
+                    <option value="Administrative">Administrative</option>
+                    <option value="Engineering">Engineering</option>
+                    <option value="Executive">Executive</option>
+                    <option value="Marketing">Marketing</option>
+                    <option value="Operations">Operations</option>
+                    <option value="Sales">Sales</option>
+                </select>
+            </p><br>
+            <input type="submit" id="submit" value="Add Employee">
+            <br>
+    </form>
+    <h2 id="employee_header">&nbsp;</h2>
+    <table id="employee_table"></table>
+</body>
+</html>
